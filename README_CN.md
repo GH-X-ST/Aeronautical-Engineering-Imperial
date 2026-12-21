@@ -23,6 +23,7 @@
 - [大三 (2024–2025)](#year-3-20242025)
 - [大四 (2025–2026)](#year-4-20252026)
 - [由外部参考资料覆盖的课程](#modules-covered-by-external-references)
+- [许可协议](#license)
 
 ---
 
@@ -261,3 +262,13 @@
 ### 大四
 - **AERO70001 — 航空工程硕士个人项目**  
   欢迎看看我的毕业设计 [风之谷](https://github.com/GH-X-ST/Nausicaa)：*不确定室内上升气流条件下小型固定翼滑翔机的生存性引导仿真到实飞迁移*。
+
+---
+
+<a id="license"></a>
+
+## 许可协议
+
+本仓库中 Hanchen Li 有权授权的材料均适用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)，包括学习笔记、习题解答、代码、论文和设计素材。
+
+[其他贡献者](Contributing.md#acknowledgements)、帝国理工学院及其他第三方的材料沿用各自的授权条款。若文件另有许可声明，以该声明为准。

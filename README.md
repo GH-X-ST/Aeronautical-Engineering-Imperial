@@ -23,6 +23,7 @@ I‘d be eternally, infinitely, cosmically grateful if anyone could contribute o
 - [Year 3 (2024–2025)](#year-3-20242025)
 - [Year 4 (2025–2026)](#year-4-20252026)
 - [Modules covered by external references](#modules-covered-by-external-references)
+- [License](#license)
 
 ---
 
@@ -245,3 +246,11 @@ I‘d be eternally, infinitely, cosmically grateful if anyone could contribute o
 ### Year 4
 - **AERO70001 — MEng Aeronautics Individual Project**  
   Explore my project [Nausicaa](https://github.com/GH-X-ST/Nausicaa): *Viability-Guided Sim-to-Real Transfer for a Small Fixed-Wing Glider in Uncertain Indoor Updrafts*.
+
+---
+
+## License
+
+The [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) covers the materials Hanchen Li has the right to license in this repository, including study notes, solutions, code, papers, and design assets.
+
+Materials from [other contributors](Contributing.md#acknowledgements), Imperial College London, and other third parties retain their own terms. Separate license notices take precedence for the files they cover.
